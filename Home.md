@@ -34,9 +34,10 @@ This project demonstrates the following course content:
 - Linux File Handling
 
 ## New Content
+- **Live feed capture**: Getting the video input from the webcam. https://github.com/shruthi-thallapally/Computer-Vision-Project-Real-time-Continuous-Transformation-Analysis-.git
+- **Motion Detection**:Detecting the motion from the live feed. https://www.instructables.com/Raspberry-Pi-Motion-Detection-Security-Camera/ 
+- **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements. https://www.hackster.io/eric_tang2017/wild-animal-detecting-and-monitoring-043da5
 
-- **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements.
-- **Real-time Communication**: A socket-based alert system will be developed to notify users immediately of animal presence.
 
 ## Shared Material
 
