@@ -1,12 +1,14 @@
 # Project Overview
 
 The **Smart Farm Security and Animal Detection System** is designed to enhance farm security by detecting and tracking animal movement within farm premises. The system uses a Raspberry Pi 3B for real-time video processing and socket-based communication for sending alerts to remote devices.
+<img width="509" alt="image" src="https://github.com/user-attachments/assets/9cbab3e4-ef86-4cd6-ad8c-dc153c264e15">
+
 
 ## Goals and Motivation
 
 - To develop a real-time monitoring system that can detect animal presence within specified zones on a farm.
 - To improve farm security by alerting users to potential intrusions by animals or wildlife that could harm crops or livestock.
-- To build a cost-effective and scalable solution that leverages open-source software and hardware components.
+- To build a cost-effective, scalable solution leveraging open-source software and hardware components.
 
 ## Target Build System
 
@@ -16,7 +18,7 @@ The **Smart Farm Security and Animal Detection System** is designed to enhance f
 
 - The system will be implemented on a **Raspberry Pi 3B**, equipped with a camera module for continuous video capture.
 - Additional hardware details:
-  - Self-sourced Raspberry Pi 3B board and compatible camera module.
+  - Raspberry Pi 3B board and compatible camera module from e-store.
   - Custom Buildroot image tailored to the requirements of video processing and network communication.
 
 ## Open Source Projects Used
@@ -26,24 +28,26 @@ The **Smart Farm Security and Animal Detection System** is designed to enhance f
 
 ## Previously Discussed Content
 
-- The project will build on concepts from previous assignments, including socket programming and custom kernel builds with Buildroot.
-- Techniques like multithreading and scheduling policies (e.g., **SCHED_FIFO**) will be revisited for optimizing frame processing in real-time.
+This project demonstrates the following course content:
+- Use of build root
+- Socket Programming
+- Linux File Handling
 
 ## New Content
 
 - **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements.
-- **Real-time Communication**: A socket-based alert system will be developed to notify users immediately of animal presence, with the option to send images or video snippets of detected movement.
-- **IoT Integration** (Optional): The system may be expanded to integrate with IoT platforms for remote data logging and analysis.
+- **Real-time Communication**: A socket-based alert system will be developed to notify users immediately of animal presence.
 
 ## Shared Material
 
-- The Buildroot configuration and application code will be hosted in a GitHub repository at `[repository-link]`.
-- The final documentation and source code will be shared as part of the repository.
+This project extends work from the previous semester(ECEN 5623), which involved implementing a comprehensive suite of image transformation algorithms to process video frames in real-time using OpenCV.
 
 ## Source Code Organization
 
-- The source code will be organized into distinct modules:
-  - **Video Processing**: For handling frame capture and animal detection.
-  - **Networking**: For managing socket communication and alert dispatch.
-  - **Configuration Files**: For Buildroot and OpenCV setup.
+All the code related to this will be found at https://github.com/shruthi-thallapally/AESD-Final-Project.git
 
+## Group Overview
+All the work in this project will be done by me(Shruthi Thallapally)
+
+## Schedule Page
+The schedule of this project can be found at https://github.com/users/shruthi-thallapally/projects/1/views/4
