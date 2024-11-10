@@ -34,9 +34,9 @@ This project demonstrates the following course content:
 - Linux File Handling
 
 ## New Content
-- **Live feed capture**: Getting the video input from the webcam. https://github.com/shruthi-thallapally/Computer-Vision-Project-Real-time-Continuous-Transformation-Analysis-.git
-- **Motion Detection**:Detecting the motion from the live feed. https://www.instructables.com/Raspberry-Pi-Motion-Detection-Security-Camera/ 
-- **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements. https://www.hackster.io/eric_tang2017/wild-animal-detecting-and-monitoring-043da5
+- **Live feed capture**: Getting the video input from the webcam.[reference](https://github.com/shruthi-thallapally/Computer-Vision-Project-Real-time-Continuous-Transformation-Analysis-.git)
+- **Motion Detection**:Detecting the motion from the live feed. [reference](https://www.instructables.com/Raspberry-Pi-Motion-Detection-Security-Camera/) 
+- **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements. [reference](https://www.hackster.io/eric_tang2017/wild-animal-detecting-and-monitoring-043da5)
 
 
 ## Shared Material
@@ -45,10 +45,10 @@ This project extends work from the previous semester(ECEN 5623), which involved 
 
 ## Source Code Organization
 
-All the code related to this will be found at https://github.com/shruthi-thallapally/AESD-Final-Project.git
+All the code related to this will be found at [my](https://github.com/shruthi-thallapally/AESD-Final-Project.git) repo.
 
 ## Group Overview
 All the work in this project will be done by me(Shruthi Thallapally)
 
 ## Schedule Page
-The schedule of this project can be found at https://github.com/users/shruthi-thallapally/projects/1/views/4
+The schedule of this project can be found [here](https://github.com/users/shruthi-thallapally/projects/1/views/4)
