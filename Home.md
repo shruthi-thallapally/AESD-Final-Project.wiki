@@ -6,9 +6,9 @@ The Remote Temperature Monitoring System is designed to provide real-time temper
 
 ## Goals and Motivation
 
-To create a low-cost, real-time temperature monitoring solution for remote environments.
-To leverage open-source hardware and software to provide scalable and customizable temperature monitoring capabilities.
-To improve environmental monitoring for applications in smart homes, greenhouses, or industrial facilities.
+- To create a low-cost, real-time temperature monitoring solution for remote environments.
+- To leverage open-source hardware and software to provide scalable and customizable temperature monitoring capabilities.
+- To improve environmental monitoring for applications in smart homes, greenhouses, or industrial facilities.
 
 ## Target Build System
 
@@ -18,9 +18,9 @@ To improve environmental monitoring for applications in smart homes, greenhouses
 
 The system will be deployed on a Raspberry Pi 3B, equipped with the following:
 
--SHT21 Sensor: A digital temperature and humidity sensor connected via I2C interface.
--Custom Buildroot Image: Tailored to support I2C drivers, the SHT21 sensor, and socket communication.
--Networking Module: Built-in WiFi or Ethernet on Raspberry Pi 3B for remote data transmission.
+- SHT21 Sensor: A digital temperature and humidity sensor connected via I2C interface.
+- Custom Buildroot Image: Tailored to support I2C drivers, the SHT21 sensor, and socket communication.
+- Networking Module: Built-in WiFi or Ethernet on Raspberry Pi 3B for remote data transmission.
 
 ## Open Source Projects Used
 
@@ -35,9 +35,9 @@ This project demonstrates the following course content:
 - Linux File Handling
 
 ## New Content
--**I2C Sensor Data Retrieval**: Using the Raspberry Pi's I2C bus to fetch temperature and humidity data from the SHT21 sensor.
--**Remote Communication**: Implementing a server-client model for transmitting sensor data to remote systems in real-time.
--**Sensor Integration**: Configuring and initializing the SHT21 driver within the Buildroot-generated image.
+- **I2C Sensor Data Retrieval**: Using the Raspberry Pi's I2C bus to fetch temperature and humidity data from the SHT21 sensor.
+- **Remote Communication**: Implementing a server-client model for transmitting sensor data to remote systems in real-time.
+- **Sensor Integration**: Configuring and initializing the SHT21 driver within the Buildroot-generated image.
 
 ## Shared Material
 
