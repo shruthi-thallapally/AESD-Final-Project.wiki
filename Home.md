@@ -1,6 +1,6 @@
 # Project Overview
 
-The Remote Temperature Monitoring System is designed to provide real-time temperature data from a remote location using a Raspberry Pi 3B board and an SHT21 sensor. The system leverages a custom Buildroot-generated Linux image optimized for IoT applications. Temperature readings are transmitted to remote devices via socket-based communication, enabling continuous monitoring and potential integration with alerting systems.
+The **Remote Temperature Monitoring System** is designed to provide real-time temperature data from a remote location using a Raspberry Pi 3B board and an SHT21 sensor. The system leverages a custom Buildroot-generated Linux image optimized for IoT applications. Temperature readings are transmitted to remote devices via socket-based communication, enabling continuous monitoring and potential integration with alerting systems.
 <img width="485" alt="image" src="https://github.com/user-attachments/assets/377956d6-cf7f-4387-b261-5772bd8f4d5c">
 
 
