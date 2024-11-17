@@ -1,14 +1,14 @@
 # Project Overview
 
-The **Smart Farm Security and Animal Detection System** is designed to enhance farm security by detecting and tracking animal movement within farm premises. The system uses a Raspberry Pi 3B for real-time video processing and socket-based communication for sending alerts to remote devices.
-<img width="509" alt="image" src="https://github.com/user-attachments/assets/9cbab3e4-ef86-4cd6-ad8c-dc153c264e15">
+The Remote Temperature Monitoring System is designed to provide real-time temperature data from a remote location using a Raspberry Pi 3B board and an SHT21 sensor. The system leverages a custom Buildroot-generated Linux image optimized for IoT applications. Temperature readings are transmitted to remote devices via socket-based communication, enabling continuous monitoring and potential integration with alerting systems.
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/377956d6-cf7f-4387-b261-5772bd8f4d5c">
 
 
 ## Goals and Motivation
 
-- To develop a real-time monitoring system that can detect animal presence within specified zones on a farm.
-- To improve farm security by alerting users to potential intrusions by animals or wildlife that could harm crops or livestock.
-- To build a cost-effective, scalable solution leveraging open-source software and hardware components.
+To create a low-cost, real-time temperature monitoring solution for remote environments.
+To leverage open-source hardware and software to provide scalable and customizable temperature monitoring capabilities.
+To improve environmental monitoring for applications in smart homes, greenhouses, or industrial facilities.
 
 ## Target Build System
 
@@ -16,15 +16,16 @@ The **Smart Farm Security and Animal Detection System** is designed to enhance f
 
 ## Hardware Platform
 
-- The system will be implemented on a **Raspberry Pi 3B**, equipped with a camera module for continuous video capture.
-- Additional hardware details:
-  - Raspberry Pi 3B board and compatible camera module from e-store.
-  - Custom Buildroot image tailored to the requirements of video processing and network communication.
+The system will be deployed on a Raspberry Pi 3B, equipped with the following:
+
+-SHT21 Sensor: A digital temperature and humidity sensor connected via I2C interface.
+-Custom Buildroot Image: Tailored to support I2C drivers, the SHT21 sensor, and socket communication.
+-Networking Module: Built-in WiFi or Ethernet on Raspberry Pi 3B for remote data transmission.
 
 ## Open Source Projects Used
 
-- **OpenCV**: For animal detection and image processing. The project will utilize OpenCV for tasks such as motion detection, contour detection, and background subtraction.
-- **Linux Socket Programming**: For implementing client-server communication to send real-time alerts to remote devices.
+- **Linux I2C Subsystem**: For communication with the SHT21 sensor.
+- **Linux Socket Programming**: The code from assignments, for implementing client-server communication to send real-time alerts to remote devices.
 
 ## Previously Discussed Content
 
@@ -34,14 +35,13 @@ This project demonstrates the following course content:
 - Linux File Handling
 
 ## New Content
-- **Live feed capture**: Getting the video input from the webcam.[reference](https://github.com/shruthi-thallapally/Computer-Vision-Project-Real-time-Continuous-Transformation-Analysis-.git)
-- **Motion Detection**:Detecting the motion from the live feed. [reference](https://www.instructables.com/Raspberry-Pi-Motion-Detection-Security-Camera/) 
-- **Animal Detection Algorithms**: Utilizing OpenCV, the system will implement algorithms for detecting animals and filtering out non-relevant movements. [reference](https://www.hackster.io/eric_tang2017/wild-animal-detecting-and-monitoring-043da5)
-
+-**I2C Sensor Data Retrieval**: Using the Raspberry Pi's I2C bus to fetch temperature and humidity data from the SHT21 sensor.
+-**Remote Communication**: Implementing a server-client model for transmitting sensor data to remote systems in real-time.
+-**Sensor Integration**: Configuring and initializing the SHT21 driver within the Buildroot-generated image.
 
 ## Shared Material
 
-This project extends work from the previous semester(ECEN 5623), which involved implementing a comprehensive suite of image transformation algorithms to process video frames in real-time using OpenCV.
+None
 
 ## Source Code Organization
 
