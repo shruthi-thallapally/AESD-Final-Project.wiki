@@ -52,3 +52,8 @@ All the work in this project will be done by me(Shruthi Thallapally)
 
 ## Schedule Page
 The schedule of this project can be found [here](https://github.com/users/shruthi-thallapally/projects/1/views/4)
+
+## Changes from the Project Proposal
+My initial project idea was "Smart Farm Security and Animal Detection", the success of which depends on the accuracy of the animal detection model.
+
+After careful consideration and initial work on my original project proposal, I realized that the scope and complexity of the project were beyond what could reasonably be completed by an individual within the given timeframe. To ensure I could focus on delivering a high-quality, impactful solution, I decided to revise my project to one that aligns better with my available resources and time. This adjustment allows me to leverage my skills effectively while staying on track with project milestones.
