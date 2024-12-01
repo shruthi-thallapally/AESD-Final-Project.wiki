@@ -46,6 +46,7 @@ None
 ## Source Code Organization
 
 All the code related to this will be found at [my](https://github.com/shruthi-thallapally/AESD-Final-Project.git) repo.
+Application code can be found [here](https://github.com/cu-ecen-aeld/final-project-shruthi-thallapally.git).
 
 ## Group Overview
 All the work in this project will be done by me(Shruthi Thallapally)
