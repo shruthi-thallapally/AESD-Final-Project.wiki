@@ -54,6 +54,10 @@ All the work in this project will be done by me(Shruthi Thallapally)
 ## Schedule Page
 The schedule of this project can be found [here](https://github.com/users/shruthi-thallapally/projects/1/views/4)
 
+## Project Demo
+The project demo can be viewed [here](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/shth2398_colorado_edu/Eai4yacN1OVKuqB13PTW3zwBwBUGrr_UkNVbcBarNsuhAA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=W0wsUF)
+The demo overview can be seen [here](https://github.com/shruthi-thallapally/AESD-Final-Project/wiki/Shruthi's-Final-Project-Demo-Video)
+
 ## Changes from the Project Proposal
 My initial project idea was "Smart Farm Security and Animal Detection", the success of which depends on the accuracy of the animal detection model.
 
